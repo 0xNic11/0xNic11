@@ -68,7 +68,7 @@ My focus lies in crafting **robust, production-ready ML pipelines** with a stron
 
 | Project | Description | Tech |
 |---|---|---|
-| [**naked-ml**](https://github.com/0xNic11/naked-ml) | Popular ML algorithms built from scratch using only Python built-ins and NumPy — for deep educational understanding | `Python` `NumPy` |
+| [**naked-ml**](https://github.com/0xNic11/naked-ml) | Popular ML algorithms built from scratch using only Python built-ins and NumPy for deep educational understanding | `Python` `NumPy` |
 | [**fraud-ml-deployment**](https://github.com/0xNic11/fraud-ml-deployment) | End-to-end fraud detection pipeline with threshold tuning, robustness analysis, and a full monitoring plan | `Python` `scikit-learn` |
 | [**credit-default-ensemble-ml**](https://github.com/0xNic11/credit-default-ensemble-ml) | Credit default prediction using Random Forest & Gradient Boosting with probability-based error analysis | `Python` `scikit-learn` |
 | [**customer-churn-ml**](https://github.com/0xNic11/customer-churn-ml) | Leakage-safe churn prediction pipeline with reproducible evaluation and baseline modeling | `Python` `scikit-learn` |
