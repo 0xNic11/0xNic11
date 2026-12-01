@@ -1,107 +1,75 @@
 <div align="center">
 
-# Abdullah Ashraf
-### Machine Learning Engineer · AI Practitioner · Cairo, Egypt
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Abdullah+%F0%9F%91%8B;Machine+Learning+Engineer;I+build+models+that+survive+production" alt="Typing intro" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/0xNic11/)
-[![Twitter](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/0xNic11)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0xNic11)
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=apple&logoColor=white)](mailto:abdallahashraf5501@icloud.com)
+**ML Engineer · AI Practitioner · London, Ontario 🇨🇦**
 
-![Open to Work](https://img.shields.io/badge/🟢_Open_to_Work-Actively_Looking-2ea44f?style=for-the-badge)
+<a href="https://www.linkedin.com/in/0xNic11/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/0xNic11"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+<a href="mailto:abdallahashraf5501@icloud.com"><img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=apple&logoColor=white" alt="Email" /></a>
+<img src="https://img.shields.io/badge/Open_to_Work-2ea44f?style=flat-square&logo=checkmarx&logoColor=white" alt="Open to work" />
 
 </div>
 
 ---
 
-## About Me
+### 🧠 About
 
-I'm a passionate Machine Learning and AI practitioner with **2+ years of hands-on experience** building end-to-end intelligent systems from raw data to deployed, monitored models.
+I build **end-to-end ML systems**, from raw data to deployed, monitored models, with a focus on reproducibility, explainability, and real-world performance.
 
-My focus lies in crafting **robust, production-ready ML pipelines** with a strong emphasis on reproducibility, explainability, and real-world performance. I enjoy working across the full ML lifecycle: exploratory analysis, feature engineering, model selection, threshold tuning, and robustness evaluation.
+```python
+abdullah = {
+    "role":      "Machine Learning Engineer",
+    "focus":     ["fraud detection", "credit risk", "churn", "sports analytics"],
+    "learning":  ["MLOps", "model monitoring", "LLM agents"],
+    "belief":    "A good confusion matrix tells a better story than accuracy ever will.",
+}
+```
 
-- 🔭 Currently building ML projects focused on **fraud detection**, **credit risk**, and **churn prediction**
-- 🌱 Deepening expertise in **ensemble methods**, **MLOps**, and **model monitoring**
-- 🧠 I once implemented gradient descent from scratch just to make sure I *actually* understood it. Turns out I didn't, then I did
-- ⚡ Firm believer that a good confusion matrix tells a better story than accuracy ever will
-- 📍 Based in **Cairo, Egypt**
+### 🛠️ Stack
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=py,sklearn,tensorflow,pytorch,mysql,git,github,vscode&theme=dark" alt="Tech stack" />
+</p>
 
-## Tech Stack
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
-**Languages**
+### 🚀 Featured Projects
 
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![SQL](https://img.shields.io/badge/SQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Machine Learning**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189fdd?style=for-the-badge&logo=python&logoColor=white)
-![Random Forest](https://img.shields.io/badge/Random_Forest-3CB371?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-
-**Data & Analysis**
-
-![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-777BB4?style=for-the-badge&logo=numpy&logoColor=white)
-
-**Visualization**
-
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
-
-**Environment & Tools**
-
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=Jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-
----
-
-## Featured Projects
-
-| Project | Description | Tech |
+| Project | What it does | Stack |
 |---|---|---|
-| [**naked-ml**](https://github.com/0xNic11/naked-ml) | Popular ML algorithms built from scratch using only Python built-ins and NumPy for deep educational understanding | `Python` `NumPy` |
-| [**fraud-ml-deployment**](https://github.com/0xNic11/fraud-ml-deployment) | End-to-end fraud detection pipeline with threshold tuning, robustness analysis, and a full monitoring plan | `Python` `scikit-learn` |
-| [**credit-default-ensemble-ml**](https://github.com/0xNic11/credit-default-ensemble-ml) | Credit default prediction using Random Forest & Gradient Boosting with probability-based error analysis | `Python` `scikit-learn` |
-| [**customer-churn-ml**](https://github.com/0xNic11/customer-churn-ml) | Leakage-safe churn prediction pipeline with reproducible evaluation and baseline modeling | `Python` `scikit-learn` |
-| [**netflix-pandas-project**](https://github.com/0xNic11/netflix-pandas-project) | Multi-table Pandas mini-project simulating a real-world data environment with programmatically generated auxiliary tables | `Python` `Pandas` |
-| [**medical-no-show-analysis**](https://github.com/0xNic11/medical-no-show-analysis) | EDA of medical no-shows with data cleaning, feature engineering, and visualization for ML readiness | `Python` `Pandas` |
+| 🏎️ [**f1-race-pace-prediction**](https://github.com/0xNic11/f1-race-pace-prediction) | Predicts F1 lap times from tyre wear, fuel load, weather and car pace. Race-grouped validation, tested on the unseen 2024 season | `FastF1` `scikit-learn` |
+| 🤖 [**ai-job-search**](https://github.com/0xNic11/ai-job-search) | Local-first AI job search framework on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews | `Python` `Claude Code` |
+| 🧮 [**naked-ml**](https://github.com/0xNic11/naked-ml) | Popular ML algorithms from scratch with only Python built-ins and NumPy | `Python` `NumPy` |
+| 🛡️ [**fraud-ml-deployment**](https://github.com/0xNic11/fraud-ml-deployment) | End-to-end fraud detection: threshold tuning, robustness analysis, monitoring plan | `scikit-learn` |
+| 💳 [**credit-default-ensemble-ml**](https://github.com/0xNic11/credit-default-ensemble-ml) | Credit default prediction with Random Forest & Gradient Boosting, probability-based error analysis | `scikit-learn` |
+| 📉 [**customer-churn-ml**](https://github.com/0xNic11/customer-churn-ml) | Leakage-safe churn pipeline with reproducible evaluation | `scikit-learn` |
 
----
+<sub>More: [medical-no-show-analysis](https://github.com/0xNic11/medical-no-show-analysis) · [netflix-pandas-project](https://github.com/0xNic11/netflix-pandas-project) · [netflix-sql-analysis](https://github.com/0xNic11/netflix-sql-analysis)</sub>
 
-## GitHub Stats
+### 📊 GitHub Activity
 
 <div align="center">
-
-<table width="100%"><tr>
-<td width="50%" align="center"><img width="100%" src="https://github-readme-stats-mu-weld-51.vercel.app/api?username=0xNic11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" /></td>
-<td width="50%" align="center"><img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=0xNic11&theme=tokyonight&hide_border=true" /></td>
-</tr></table>
-
-<table width="100%"><tr>
-<td width="35%" align="center"><img width="100%" src="https://github-readme-stats-mu-weld-51.vercel.app/api/top-langs/?username=0xNic11&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" /></td>
-<td width="65%" align="center"><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xNic11&theme=tokyonight" /></td>
-</tr></table>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0xNic11&theme=tokyonight" alt="Stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=0xNic11&theme=tokyonight" alt="Top languages" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=0xNic11&theme=tokyonight&hide_border=true" alt="Streak" />
 </div>
 
 ---
 
-## Let's Connect
-
-I'm actively looking for **ML Engineering** or **Data Science** roles where I can contribute to meaningful, real-world impact.
-
-📬 Reach me at **abdallahashraf5501@icloud.com**, via [LinkedIn](https://www.linkedin.com/in/0xNic11/), or on [Twitter/X](https://twitter.com/0xNic11) — always happy to connect.
-
 <div align="center">
 
-*"Build things that work. Understand why they work."*
+**Looking for ML Engineering or Data Science roles.** Let's talk: [LinkedIn](https://www.linkedin.com/in/0xNic11/) · [Email](mailto:abdallahashraf5501@icloud.com)
+
+<sub><i>"Build things that work. Understand why they work."</i></sub>
 
 </div>
