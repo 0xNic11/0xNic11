@@ -47,7 +47,6 @@ abdullah = {
 | Project | What it does | Stack |
 |---|---|---|
 | 🏎️ [**f1-race-pace-prediction**](https://github.com/0xNic11/f1-race-pace-prediction) | Predicts F1 lap times from tyre wear, fuel load, weather and car pace. Race-grouped validation, tested on the unseen 2024 season | `FastF1` `scikit-learn` |
-| 🤖 [**ai-job-search**](https://github.com/0xNic11/ai-job-search) | Local-first AI job search framework on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews | `Python` `Claude Code` |
 | 🧮 [**naked-ml**](https://github.com/0xNic11/naked-ml) | Popular ML algorithms from scratch with only Python built-ins and NumPy | `Python` `NumPy` |
 | 🛡️ [**fraud-ml-deployment**](https://github.com/0xNic11/fraud-ml-deployment) | End-to-end fraud detection: threshold tuning, robustness analysis, monitoring plan | `scikit-learn` |
 | 💳 [**credit-default-ensemble-ml**](https://github.com/0xNic11/credit-default-ensemble-ml) | Credit default prediction with Random Forest & Gradient Boosting, probability-based error analysis | `scikit-learn` |
