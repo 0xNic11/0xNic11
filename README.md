@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Abdullah+%F0%9F%91%8B;Machine+Learning+Engineer;I+build+models+that+survive+production" alt="Typing intro" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Abdullah+%F0%9F%91%8B;Machine+Learning+Engineer;I+build+models+that+survive+production" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=800&color=0969DA&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Abdullah+%F0%9F%91%8B;Machine+Learning+Engineer;I+build+models+that+survive+production" alt="Hi, I'm Abdullah, Machine Learning Engineer" />
+</picture>
 
 **ML Engineer · AI Practitioner · London, Ontario 🇨🇦**
 
@@ -29,7 +32,10 @@ abdullah = {
 ### 🛠️ Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,sklearn,tensorflow,pytorch,mysql,git,github,vscode&theme=dark" alt="Tech stack" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,sklearn,tensorflow,pytorch,mysql,git,github,vscode&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=py,sklearn,tensorflow,pytorch,mysql,git,github,vscode&theme=light" alt="Python, scikit-learn, TensorFlow, PyTorch, MySQL, Git, GitHub, VS Code" />
+  </picture>
 </p>
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -56,10 +62,24 @@ abdullah = {
 ### 📊 GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0xNic11&theme=tokyonight" alt="Stats" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=0xNic11&theme=tokyonight" alt="Top languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0xNic11&theme=github_dark" />
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=0xNic11&theme=github" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=0xNic11&theme=github_dark" />
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=0xNic11&theme=github" alt="Top languages by commit" />
+  </picture>
   <br/>
-  <img src="https://streak-stats.demolab.com?user=0xNic11&theme=tokyonight&hide_border=true" alt="Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=0xNic11&theme=github-dark-blue&hide_border=true" />
+    <img src="https://streak-stats.demolab.com?user=0xNic11&theme=default&hide_border=true" alt="Contribution streak" />
+  </picture>
+  <br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0xNic11/0xNic11/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/0xNic11/0xNic11/output/github-snake.svg" alt="Contribution graph snake animation" />
+  </picture>
 </div>
 
 ---
