@@ -33,7 +33,7 @@ abdullah = {
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,sklearn,tensorflow,pytorch,mysql,git,github,vscode&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Csklearn%2Ctensorflow%2Cpytorch%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=dark" />
     <img src="https://skillicons.dev/icons?i=py,sklearn,tensorflow,pytorch,mysql,git,github,vscode&theme=light" alt="Python, scikit-learn, TensorFlow, PyTorch, MySQL, Git, GitHub, VS Code" />
   </picture>
 </p>
