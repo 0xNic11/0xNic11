@@ -24,7 +24,7 @@ I build **end-to-end ML systems**, from raw data to deployed, monitored models, 
 abdullah = {
     "role":      "Machine Learning Engineer",
     "focus":     ["fraud detection", "credit risk", "churn", "sports analytics"],
-    "learning":  ["MLOps", "model monitoring", "LLM agents"],
+    "learning":  ["NLP", "MLOps", "model monitoring", "LLM agents"],
     "belief":    "A good confusion matrix tells a better story than accuracy ever will.",
 }
 ```
@@ -51,12 +51,12 @@ abdullah = {
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🚦 [**traffic-sign-detection**](https://github.com/0xNic11/traffic-sign-detection) | Detects, tracks and names 99 types of Canadian road signs in live video. A full rebuild of my 2023 Faster R-CNN graduation project, tested on real drives | `YOLO26` `PyTorch` `TensorRT` |
-| 🏎️ [**f1-race-pace-prediction**](https://github.com/0xNic11/f1-race-pace-prediction) | Predicts F1 lap times from tyre wear, fuel load, weather and car pace. Race-grouped validation, tested on the unseen 2024 season | `FastF1` `scikit-learn` |
-| 🧮 [**naked-ml**](https://github.com/0xNic11/naked-ml) | Popular ML algorithms from scratch with only Python built-ins and NumPy | `Python` `NumPy` |
 | 🛡️ [**fraud-ml-deployment**](https://github.com/0xNic11/fraud-ml-deployment) | End-to-end fraud detection: threshold tuning, robustness analysis, monitoring plan | `scikit-learn` |
 | 💳 [**credit-default-ensemble-ml**](https://github.com/0xNic11/credit-default-ensemble-ml) | Credit default prediction with Random Forest & Gradient Boosting, probability-based error analysis | `scikit-learn` |
 | 📉 [**customer-churn-ml**](https://github.com/0xNic11/customer-churn-ml) | Leakage-safe churn pipeline with reproducible evaluation | `scikit-learn` |
+| 🏎️ [**f1-race-pace-prediction**](https://github.com/0xNic11/f1-race-pace-prediction) | Predicts F1 lap times from tyre wear, fuel load, weather and car pace. Race-grouped validation, tested on the unseen 2024 season | `FastF1` `scikit-learn` |
+| 🧮 [**naked-ml**](https://github.com/0xNic11/naked-ml) | Popular ML algorithms from scratch with only Python built-ins and NumPy | `Python` `NumPy` |
+| 🚦 [**traffic-sign-detection**](https://github.com/0xNic11/traffic-sign-detection) | Detects, tracks and names 99 types of Canadian road signs in live video. A full rebuild of my 2023 Faster R-CNN graduation project, tested on real drives | `YOLO26` `PyTorch` `TensorRT` |
 
 <sub>More: [medical-no-show-analysis](https://github.com/0xNic11/medical-no-show-analysis) · [netflix-pandas-project](https://github.com/0xNic11/netflix-pandas-project) · [netflix-sql-analysis](https://github.com/0xNic11/netflix-sql-analysis)</sub>
 
