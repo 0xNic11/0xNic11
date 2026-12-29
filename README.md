@@ -51,6 +51,7 @@ abdullah = {
 
 | Project | What it does | Stack |
 |---|---|---|
+| 🚦 [**traffic-sign-detection**](https://github.com/0xNic11/traffic-sign-detection) | Detects, tracks and names 99 types of Canadian road signs in live video. A full rebuild of my 2023 Faster R-CNN graduation project, tested on real drives | `YOLO26` `PyTorch` `TensorRT` |
 | 🏎️ [**f1-race-pace-prediction**](https://github.com/0xNic11/f1-race-pace-prediction) | Predicts F1 lap times from tyre wear, fuel load, weather and car pace. Race-grouped validation, tested on the unseen 2024 season | `FastF1` `scikit-learn` |
 | 🧮 [**naked-ml**](https://github.com/0xNic11/naked-ml) | Popular ML algorithms from scratch with only Python built-ins and NumPy | `Python` `NumPy` |
 | 🛡️ [**fraud-ml-deployment**](https://github.com/0xNic11/fraud-ml-deployment) | End-to-end fraud detection: threshold tuning, robustness analysis, monitoring plan | `scikit-learn` |
